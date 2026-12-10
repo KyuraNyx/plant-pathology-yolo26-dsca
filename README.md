@@ -23,6 +23,16 @@ Designed for both **edge/mobile deployment** (down to **1.22 MB** and **5,201+ i
 
 ---
 
+## 🖥️ Interactive Web App Showcase
+
+Built with **Gradio Blocks**, the web app lets users upload a leaf image (or capture via webcam / try built-in samples) to run 1-click diagnosis, inspect Layer 9 Grad-CAM lesion localization, stress-test against 6 weather/sensor conditions, and benchmark all 3 models side-by-side:
+
+| Diagnosis & Grad-CAM Interface | Field Robustness & 3-Model Comparison |
+| :---: | :---: |
+| ![Web App Diagnosis & Metrics](assets/webapp_diagnosis.png) | ![Web App Robustness & Model Comparison](assets/webapp_tables.png) |
+
+---
+
 ## 🏗️ Architecture Overview
 
 The **DSCA (`DynamicAttention`)** block replaces standard heavy attention at Layer 9 of the backbone:
@@ -120,6 +130,7 @@ The CLI prints Top-1 & Top-3 predictions, latency, the 6-condition field stress-
 ├── requirements.txt                     # Python dependencies
 ├── daun 1.jpeg / daun 2.jpeg            # Sample leaf images for quick testing
 ├── hasil_demo_terbaru.png               # Sample CLI Grad-CAM output image
+├── assets/                              # Gradio web app UI screenshots for README showcase
 └── yolo26_dynamic_attention_results/
     ├── outputs/
     │   ├── weights/                     # Trained PyTorch weights (Baseline, Lightweight, Ultra-Lightweight)
