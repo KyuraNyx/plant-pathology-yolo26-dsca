@@ -1,0 +1,4 @@
+Model,Top-1 Accuracy (%),Macro F1,Weighted F1,Salah Prediksi,Total Test
+Baseline (C2PSA),99.835,0.99729,0.99835,9,5459
+Lightweight (YOLO26n + DSCA),99.835,0.99736,0.99835,9,5459
+Ultra-Lightweight (YOLO26u + DSCA),99.56,0.99322,0.99561,24,5459

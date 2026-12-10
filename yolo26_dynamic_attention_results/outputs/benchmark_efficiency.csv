@@ -1,0 +1,4 @@
+Model,Parameters,GFLOPs,Ukuran Bobot (MB),Latensi CUDA batch=1 (ms),Latensi CPU batch=1 (ms),Throughput CUDA (img/s)
+Baseline (C2PSA),1579782,0.399,3.282,5.247,11.678,4047.7
+Lightweight (YOLO26n + DSCA),1357000,0.376,2.821,4.661,11.221,4192.6
+Ultra-Lightweight (YOLO26u + DSCA),556848,0.24,1.221,4.439,10.419,5201.9

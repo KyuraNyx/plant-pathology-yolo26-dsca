@@ -1,0 +1,4 @@
+Model,Rasio Area Aktif CAM > 0.5
+Baseline (C2PSA),0.2912
+Lightweight (YOLO26n + DSCA),0.2915
+Ultra-Lightweight (YOLO26u + DSCA),0.2126

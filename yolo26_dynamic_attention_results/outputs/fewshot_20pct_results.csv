@@ -1,0 +1,4 @@
+Model,Citra Latih,Few-shot 20% Top-1 Acc (%),Few-shot Macro F1
+Baseline (C2PSA),8673,98.956,0.98238
+Lightweight (YOLO26n + DSCA),8673,99.029,0.98581
+Ultra-Lightweight (YOLO26u + DSCA),8673,95.604,0.94532

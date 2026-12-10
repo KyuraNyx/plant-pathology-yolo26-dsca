@@ -1,0 +1,4 @@
+Model,Bersih,Noise s=0.05,Noise s=0.10,Noise s=0.20,Gelap -0.3,Terang +0.3,Kontras x0.5,Blur k9
+Baseline (C2PSA),99.835,93.277,56.934,16.944,95.695,99.231,99.524,83.642
+Lightweight (YOLO26n + DSCA),99.835,94.688,59.938,13.482,95.549,99.341,99.56,80.234
+Ultra-Lightweight (YOLO26u + DSCA),99.56,94.651,18.795,0.348,85.089,96.41,97.985,80.692

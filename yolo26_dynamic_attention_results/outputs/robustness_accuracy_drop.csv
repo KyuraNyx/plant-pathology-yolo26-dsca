@@ -1,0 +1,4 @@
+Model,Noise s=0.05,Noise s=0.10,Noise s=0.20,Gelap -0.3,Terang +0.3,Kontras x0.5,Blur k9
+Baseline (C2PSA),-6.558,-42.901,-82.891,-4.14,-0.604,-0.311,-16.193
+Lightweight (YOLO26n + DSCA),-5.147,-39.897,-86.353,-4.286,-0.494,-0.275,-19.601
+Ultra-Lightweight (YOLO26u + DSCA),-4.909,-80.765,-99.212,-14.471,-3.15,-1.575,-18.868

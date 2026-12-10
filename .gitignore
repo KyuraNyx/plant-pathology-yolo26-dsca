@@ -1,0 +1,22 @@
+# Python caches & environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Gradio runtime cache
+.gradio/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Duplicate intermediate training checkpoints (final weights are in outputs/weights/)
+yolo26_dynamic_attention_results/runs/*/weights/last.pt
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

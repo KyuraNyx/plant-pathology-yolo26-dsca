@@ -1,0 +1,4 @@
+Model,Epoch Selesai,Epoch Terbaik,Val Top-1 Max (%),Waktu Train (menit)
+Baseline (C2PSA),32,22,99.742,93.73
+Lightweight (YOLO26n + DSCA),39,29,99.76,107.75
+Ultra-Lightweight (YOLO26u + DSCA),40,38,99.446,111.34
